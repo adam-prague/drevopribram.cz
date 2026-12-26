@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ing. Petr Fencl – Pila Láz a lesnické práce (Příbram)</title>
+  <meta name="description" content="Zakázkové řezivo, pořez dřeva, palivové dříví a kompletní lesnické služby na Příbramsku. Pila Láz u Příbrami – Ing. Petr Fencl. V oboru od roku 2009. Zavolejte: 607 901 457.">
+  <meta name="theme-color" content="#1e382b">
+
+  <!-- Open Graph pro sdílení odkazu -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:title" content="Ing. Petr Fencl – Pila Láz a lesnické práce (Příbram)">
+  <meta property="og:description" content="Zakázkové řezivo, pořez dřeva a kompletní lesnické služby na Příbramsku. V oboru od roku 2009.">
+  <meta property="og:image" content="img/Gemini_Generated_Image_d15fe0d117ef51f6.jpeg">
+
+  <!-- SVG Favicon (strom / dřevo - žádné chybějící soubory na GitHub Pages) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231e382b'/%3E%3Cpath d='M32 10L16 30h9l-7 14h11v10h6V44h11l-7-14h9L32 10z' fill='%23d4944c'/%3E%3C/svg%3E">
+
+  <!-- Google Fonts s plnou českou diakritikou (latin-ext) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Strukturovaná data pro vyhledávače -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Ing. Petr Fencl – Pila Láz a lesnické práce",
+    "description": "Zakázkové řezivo, pořez dřeva, prodej palivového dřeva a kompletní lesnické služby na Příbramsku.",
+    "telephone": "+420607901457",
+    "email": "info@drevopribram.cz",
+    "foundingDate": "2009",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Láz",
+      "addressRegion": "Středočeský kraj",
+      "postalCode": "262 41",
+      "addressCountry": "CZ"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 49.644658,
+      "longitude": 13.905749
+    },
+    "areaServed": "Příbram a okolí"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Horní fixní navigace (dvouřádková pro přehlednost na desktopu) -->
+  <header class="site-header" id="top">
+    <div class="header-top">
+      <div class="container header-top-inner">
+        <a href="#top" class="brand" aria-label="Pila Láz – Ing. Petr Fencl, návrat nahoru">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 3L7 15h6l-5 9h16l-5-9h6L16 3z"/>
+              <path d="M16 24v5"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>Pila Láz</strong>
+            <span>Ing. Petr Fencl • lesnické práce</span>
+          </span>
+        </a>
+
+        <div class="header-actions">
+          <span class="header-location">Provozovna Láz u Příbrami</span>
+          <a href="tel:+420607901457" class="header-phone" aria-label="Zavolat na číslo 607 901 457">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span>607 901 457</span>
+          </a>
+
+          <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Otevřít menu">
+            <span class="menu-bar"></span>
+            <span class="menu-bar"></span>
+            <span class="menu-bar"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <nav class="main-nav" id="main-nav" aria-label="Hlavní navigace">
+      <div class="container">
+        <ul class="nav-list">
+          <li><a href="#sluzby">Služby</a></li>
+          <li><a href="#o-nas">O nás</a></li>
+          <li><a href="#fotogalerie">Fotogalerie</a></li>
+          <li><a href="#recenze">Recenze</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Úvodní sekce (Hero) -->
+    <section class="hero">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="img/Gemini_Generated_Image_d15fe0d117ef51f6.jpeg"
+          alt="Areál pily v Lázu u Příbrami – čerstvě nařezané hranoly a připravená kulatina u lesa"
+          fetchpriority="high"
+        >
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot" aria-hidden="true"></span>
+          Poctivé řemeslo na úpatí Brd • Od roku 2009
+        </div>
+
+        <h1>Ing. Petr Fencl – Pila Láz a&nbsp;lesnické práce (Příbram)</h1>
+
+        <p class="hero-subtitle">
+          Zakázkové řezivo, pořez dřeva a&nbsp;kompletní lesnické služby na Příbramsku. V&nbsp;oboru od roku 2009.
+        </p>
+
+        <div class="hero-cta">
+          <a href="tel:+420607901457" class="btn btn-primary btn-lg">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            Zavolat a poptat: 607&nbsp;901&nbsp;457
+          </a>
+          <a href="#sluzby" class="btn btn-outline-light btn-lg">
+            Naše služby
+          </a>
+        </div>
+
+        <ul class="hero-highlights" aria-label="Základní informace">
+          <li>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Provozovna Láz u Příbrami
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Řezivo přesně na míru
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Rychlé nacenění po telefonu
+          </li>
+        </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Služby -->
+    <section class="section section-light" id="sluzby">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Co pro vás zajistíme</span>
+          <h2>Naše služby</h2>
+          <p>Od těžby a péče o les až po přesně nařezané stavební či palivové dřevo.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Karta 1 -->
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="8"/>
+                <circle cx="12" cy="12" r="2.5"/>
+                <path d="M12 2v2M19.07 4.93l-1.41 1.41M22 12h-2M19.07 19.07l-1.41-1.41M12 22v-2M4.93 19.07l1.41-1.41M2 12h2M4.93 4.93l1.41 1.41"/>
+              </svg>
+            </div>
+            <h3>Pilařská výroba a&nbsp;řezivo na zakázku</h3>
+            <p>Obrábění dřeva a&nbsp;prodej na míru – hranoly, prkna, fošny, krovy, střešní latě a&nbsp;další základní zpracování dřeva.</p>
+          </article>
+
+          <!-- Karta 2 -->
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2c.5 3.5 3.5 5.5 3.5 9a3.5 3.5 0 1 1-7 0c0-2 1-3.5 2-5-.5 1.5.5 2.5 1.5 2.5 0-2.5-.5-4.5 0-6.5z"/>
+                <path d="M4 19l16-4"/>
+                <path d="M4 15l16 4"/>
+                <line x1="5" y1="22" x2="19" y2="22"/>
+              </svg>
+            </div>
+            <h3>Prodej palivového dřeva</h3>
+            <p>Palivové dříví pro topnou sezónu.</p>
+          </article>
+
+          <!-- Karta 3 -->
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 4l6 6-8 8H6v-6l8-8z"/>
+                <path d="M3 21h18"/>
+                <path d="M12 8l4 4"/>
+              </svg>
+            </div>
+            <h3>Lesnické práce a&nbsp;těžba</h3>
+            <p>Kácení stromů, těžba dřeva, přibližování a&nbsp;odvoz dřeva z&nbsp;lesa.</p>
+          </article>
+
+          <!-- Karta 4 -->
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3L5 13h5l-4 7h12l-4-7h5L12 3z"/>
+                <line x1="12" y1="20" x2="12" y2="23"/>
+              </svg>
+            </div>
+            <h3>Péče o&nbsp;les</h3>
+            <p>Sazenice, ochrana dřeva a&nbsp;další lesnické činnosti.</p>
+          </article>
+        </div>
+
+        <!-- Poznámka pod službami (bez ceníku -> rovnou zavolat) -->
+        <div class="pricing-callout">
+          <div class="pricing-callout-text">
+            <h3>Individuální nacenění po telefonu</h3>
+            <p>
+              <strong>Ceník na webu neuvádíme</strong> – každá zakázka je jiná. Stačí zavolat, říct požadované rozměry řeziva nebo rozsah lesnických prací a&nbsp;rovnou se domluvíme na férové ceně i&nbsp;termínu.
+            </p>
+          </div>
+          <a href="tel:+420607901457" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            Zavolat: 607 901 457
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Proč si vybrat nás (O nás) -->
+    <section class="section section-forest" id="o-nas">
+      <div class="container">
+        <div class="section-header section-header-light">
+          <span class="section-eyebrow">O nás</span>
+          <h2>Proč si vybrat nás</h2>
+          <p>Zakládáme si na poctivém řemesle, spolehlivosti a osobní domluvě bez zbytečného papírování.</p>
+        </div>
+
+        <div class="trust-grid">
+          <div class="trust-item">
+            <div class="trust-number" aria-hidden="true">2009</div>
+            <h3>Zkušenosti v&nbsp;oboru již od roku 2009</h3>
+            <p>Více než patnáct let praxe se zpracováním dřeva a&nbsp;lesnickými pracemi v&nbsp;regionu Příbramska.</p>
+          </div>
+
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L4 9h5l-4 7h14l-4-7h5L12 2z"/>
+                <path d="M4 20h16"/>
+              </svg>
+            </div>
+            <h3>Komplexní služba od kácení v&nbsp;lese až po nařezané krovy</h3>
+            <p>Postaráme se o&nbsp;stromy v&nbsp;lese, vytěžené dřevo svezeme a&nbsp;na pile v&nbsp;Lázu nařežeme přesně podle vašich potřeb.</p>
+          </div>
+
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 6L9 17l-5-5"/>
+              </svg>
+            </div>
+            <h3>Férový a&nbsp;osobní přístup</h3>
+            <p>Jednáte přímo s&nbsp;námi. Co si po telefonu domluvíme, to platí – kvalitně a&nbsp;v&nbsp;dohodnutém termínu.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Fotogalerie z provozu -->
+    <section class="section section-sand" id="fotogalerie">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Ukázky z praxe</span>
+          <h2>Fotogalerie z provozu</h2>
+          <p>Nahlédněte přímo do areálu naší pily v Lázu u Příbrami.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <button type="button" class="gallery-trigger" data-full="img/Gemini_Generated_Image_00cd9b2d25657e01.jpeg" data-caption="Naše pila v Lázu – Zázemí provozovny s připravenou kulatinou i hotovým stavebním řezivem.">
+              <img
+                src="img/Gemini_Generated_Image_00cd9b2d25657e01.jpeg"
+                alt="Naše pila v Lázu – zázemí provozovny s připravenou kulatinou i hotovým stavebním řezivem"
+                loading="lazy"
+                decoding="async"
+              >
+            </button>
+            <figcaption>
+              <strong>Naše pila v Lázu</strong>
+              <span>Zázemí provozovny s připravenou kulatinou i hotovým stavebním řezivem.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button type="button" class="gallery-trigger" data-full="img/Gemini_Generated_Image_d01b11471fd73c79.jpeg" data-caption="Vnitřní zázemí pily – kolejová dráha a pořez zakázkového řeziva">
+              <img
+                src="img/Gemini_Generated_Image_d01b11471fd73c79.jpeg"
+                alt="Interiér pilařské haly s dřevěnými krovy, kolejemi a nařezaným dřevem"
+                class="pos-hall"
+                loading="lazy"
+                decoding="async"
+              >
+            </button>
+            <figcaption>
+              <strong>Zázemí pilařské haly</strong>
+              <span>Zpracování kmenů a pořez řeziva na míru podle požadavků zákazníka.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button type="button" class="gallery-trigger" data-full="img/Gemini_Generated_Image_f573575f200647d4.jpeg" data-caption="Sklad kulatiny a nařezaného stavebního dřeva přímo u lesa">
+              <img
+                src="img/Gemini_Generated_Image_f573575f200647d4.jpeg"
+                alt="Venkovní sklad kulatiny a srovnaného řeziva v areálu pily obklopeném lesem"
+                class="pos-yard"
+                loading="lazy"
+                decoding="async"
+              >
+            </button>
+            <figcaption>
+              <strong>Sklad kulatiny a řeziva</strong>
+              <span>Zásoba kmenů k pořezu a srovnané stavební dřevo v areálu pily.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button type="button" class="gallery-trigger" data-full="img/Gemini_Generated_Image_355b6e88a5a89814.jpeg" data-caption="Manipulace a příprava palivového dřeva na topnou sezónu">
+              <img
+                src="img/Gemini_Generated_Image_355b6e88a5a89814.jpeg"
+                alt="Terénní vysokozdvižný vozík při manipulaci s palivovým dřevem v bednách"
+                class="pos-forklift"
+                loading="lazy"
+                decoding="async"
+              >
+            </button>
+            <figcaption>
+              <strong>Palivové dřevo a manipulace</strong>
+              <span>Příprava a nakládka palivového dříví pomocí vlastní techniky.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Recenze zákazníků -->
+    <section class="section section-light" id="recenze">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Ověřená hodnocení</span>
+          <h2>Recenze zákazníků</h2>
+          <p>Co o spolupráci s námi napsali naši zákazníci.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <!-- Recenze 1 -->
+          <article class="review-card">
+            <div class="review-stars" aria-label="Hodnocení 5 z 5 hvězdiček">
+              <span aria-hidden="true">★★★★★</span>
+              <span class="review-score">5/5</span>
+            </div>
+            <blockquote class="review-quote">
+              „Super kvalita! Pán vše udělal kvalitně a&nbsp;včas, přidal i&nbsp;zdarma pár latí navíc. Doporučuju!“
+            </blockquote>
+            <footer class="review-author">
+              <strong>Adam K.</strong>
+              <span>
+                <a href="https://www.firmy.cz/detail/13251508-petr-fencl-laz.html" target="_blank" rel="noopener noreferrer" class="review-source-link">Firmy.cz</a>
+                • 15. 4. 2020
+              </span>
+            </footer>
+          </article>
+
+          <!-- Recenze 2 -->
+          <article class="review-card">
+            <div class="review-stars" aria-label="Hodnocení 5 z 5 hvězdiček">
+              <span aria-hidden="true">★★★★★</span>
+              <span class="review-score">5/5</span>
+            </div>
+            <blockquote class="review-quote">
+              „Kontakt se uskutečnil k&nbsp;naprosté spokojenosti. Dohodnuté práce byly provedeny perfektně a&nbsp;v&nbsp;dohodnutém termínu. Jednalo se o&nbsp;firmu pana Ing. Fencla. Pracoval u&nbsp;nás pan Jan Janda, který osobně vše provedl k&nbsp;plné spokojenosti. Děkuji. Vaše služba se osvědčila.“
+            </blockquote>
+            <footer class="review-author">
+              <strong>Jiří J.</strong>
+              <span>
+                <a href="https://www.firemniprofil.cz/firma/44816713/ing-petr-fencl?_fid=z3g0" target="_blank" rel="noopener noreferrer" class="review-source-link">Firemníprofil.cz</a>
+                • 30. 11. 2018
+              </span>
+            </footer>
+          </article>
+
+          <!-- Recenze 3 -->
+          <article class="review-card">
+            <div class="review-stars" aria-label="Hodnocení 5 z 5 hvězdiček">
+              <span aria-hidden="true">★★★★★</span>
+              <span class="review-score">5/5</span>
+            </div>
+            <blockquote class="review-quote">
+              „Jsem s&nbsp;jeho prací, odborností a&nbsp;přístupem velmi spokojena, mohu jen doporučit. Odvedl velmi kvalitní práci za rozumnou cenu.“
+            </blockquote>
+            <footer class="review-author">
+              <strong>Markéta C.</strong>
+              <span>
+                <a href="https://www.firemniprofil.cz/firma/44816713/ing-petr-fencl?_fid=z3g0" target="_blank" rel="noopener noreferrer" class="review-source-link">Firemníprofil.cz</a>
+                • 11. 9. 2017
+              </span>
+            </footer>
+          </article>
+        </div>
+
+        <div class="reviews-links">
+          <span>Všechna hodnocení najdete na:</span>
+          <a href="https://www.firmy.cz/detail/13251508-petr-fencl-laz.html" target="_blank" rel="noopener noreferrer">Firmy.cz ↗</a>
+          <a href="https://www.firemniprofil.cz/firma/44816713/ing-petr-fencl?_fid=z3g0" target="_blank" rel="noopener noreferrer">Firemníprofil.cz ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Kontakt a mapa -->
+    <section class="section section-sand" id="kontakt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Ozvěte se nám</span>
+          <h2>Kontakt a kudy k nám</h2>
+          <p>Nejrychleji se domluvíme po telefonu – rádi s vámi probereme vaši poptávku.</p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-info-card">
+            <div class="contact-primary-phone">
+              <span class="contact-label">Telefon pro objednávky a poptávky</span>
+              <a href="tel:+420607901457" class="phone-huge">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                607 901 457
+              </a>
+            </div>
+
+            <div class="contact-details">
+              <div class="contact-row">
+                <div class="contact-row-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Adresa provozovny (pila)</h3>
+                  <p class="contact-highlight-place">Láz u Příbrami</p>
+                  <p class="contact-muted">GPS pily: 49.644658, 13.905749</p>
+                  <p class="contact-muted">GPS vjezdu: 49.644885, 13.914635</p>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-row-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/>
+                    <polyline points="12 6 12 12 16 14"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Otevírací doba</h3>
+                  <p><strong>Po telefonické domluvě</strong></p>
+                  <p class="contact-muted">
+                    Na pile jsme prakticky každý den, ale občas vyjíždíme na kácení do terénu – zavolejte nám prosím předem, ať se nemineme.
+                  </p>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-row-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3>E-mail</h3>
+                  <!-- TODO: Zde si můžete upravit kontaktní e-mail -->
+                  <p><a href="mailto:info@drevopribram.cz" class="contact-link">info@drevopribram.cz</a></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-map-card">
+            <div class="map-frame-wrap">
+              <iframe
+                title="Mapa provozovny Pila Láz u Příbrami"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=13.897%2C49.639%2C13.922%2C49.651&amp;layer=mapnik&amp;marker=49.644658%2C13.905749"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+
+            <div class="map-nav-groups">
+              <div class="map-nav-group">
+                <span class="map-nav-label">Navigace k pile (49.644658, 13.905749)</span>
+                <div class="map-actions">
+                  <a
+                    href="https://mapy.cz/zakladni?x=13.905749&amp;y=49.644658&amp;z=16&amp;source=coor&amp;id=13.905749%2C49.644658"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-secondary"
+                  >
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polygon points="3 11 22 2 13 21 11 13 3 11"/>
+                    </svg>
+                    Mapy.cz
+                  </a>
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&amp;query=49.644658%2C13.905749"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline-dark"
+                  >
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                      <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                    Google Maps
+                  </a>
+                </div>
+              </div>
+
+              <div class="map-nav-group map-nav-entrance">
+                <span class="map-nav-label">Přesný vjezd k pile (49.644885, 13.914635)</span>
+                <div class="map-actions">
+                  <a
+                    href="https://mapy.cz/zakladni?x=13.914635&amp;y=49.644885&amp;z=16&amp;source=coor&amp;id=13.914635%2C49.644885"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline-dark btn-sm"
+                  >
+                    Vjezd v Mapy.cz
+                  </a>
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&amp;query=49.644885%2C13.914635"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline-dark btn-sm"
+                  >
+                    Vjezd v Google Maps
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. Patička (povinné zákonné údaje) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-col">
+          <p class="footer-title">Ing. Petr Fencl – Pila Láz a&nbsp;lesnické práce</p>
+          <p class="footer-desc">Zakázkové řezivo, pořez dřeva, palivové dříví a&nbsp;kompletní lesnické služby na Příbramsku od roku 2009.</p>
+        </div>
+
+        <div class="footer-col">
+          <p class="footer-heading">Rychlý kontakt</p>
+          <ul class="footer-list">
+            <li><a href="tel:+420607901457" class="footer-phone">Tel.: +420 607 901 457</a></li>
+            <li><a href="mailto:info@drevopribram.cz" class="footer-link">info@drevopribram.cz</a></li>
+            <li>Provozovna: Láz u Příbrami</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <p class="footer-heading">Navigace</p>
+          <ul class="footer-nav-list">
+            <li><a href="#sluzby">Služby</a></li>
+            <li><a href="#o-nas">O nás</a></li>
+            <li><a href="#fotogalerie">Fotogalerie</a></li>
+            <li><a href="#recenze">Recenze</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          Ing. Petr Fencl, se sídlem náměstí Fráni Kučery 355, Příbram VII, 261&nbsp;01 Příbram, IČO: 76650961. Fyzická osoba zapsaná v&nbsp;živnostenském rejstříku.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobilní spodní rychlé tlačítko pro okamžité zavolání -->
+  <div class="mobile-call-bar" aria-label="Rychlý kontakt">
+    <a href="tel:+420607901457" class="mobile-call-btn">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      Zavolat: 607 901 457
+    </a>
+  </div>
+
+  <!-- Jednoduchý lightbox pro zvětšení fotek z provozu -->
+  <dialog class="lightbox" id="lightbox" aria-label="Detail fotografie">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Zavřít fotografii">&times;</button>
+    <img src="" alt="" id="lightbox-img">
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </dialog>
+
+  <!-- Minimální JavaScript: mobilní menu a rozkliknutí fotek v galerii -->
+  <script>
+    (function () {
+      // Mobilní navigace
+      const menuBtn = document.getElementById('menu-toggle');
+      const nav = document.getElementById('main-nav');
+
+      if (menuBtn && nav) {
+        menuBtn.addEventListener('click', function () {
+          const isOpen = nav.classList.toggle('is-open');
+          menuBtn.setAttribute('aria-expanded', String(isOpen));
+        });
+
+        nav.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            nav.classList.remove('is-open');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // Lightbox pro fotogalerii
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxCaption = document.getElementById('lightbox-caption');
+      const lightboxClose = document.getElementById('lightbox-close');
+
+      if (lightbox && typeof lightbox.showModal === 'function') {
+        document.querySelectorAll('.gallery-trigger').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const fullSrc = btn.getAttribute('data-full');
+            const caption = btn.getAttribute('data-caption') || '';
+            const thumbAlt = btn.querySelector('img')?.getAttribute('alt') || caption;
+
+            lightboxImg.src = fullSrc;
+            lightboxImg.alt = thumbAlt;
+            lightboxCaption.textContent = caption;
+            lightbox.showModal();
+          });
+        });
+
+        lightboxClose.addEventListener('click', function () {
+          lightbox.close();
+        });
+
+        lightbox.addEventListener('click', function (e) {
+          if (e.target === lightbox) {
+            lightbox.close();
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
