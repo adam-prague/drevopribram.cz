@@ -998,11 +998,6 @@ a {
   gap: 0.5rem;
 }
 
-.map-nav-entrance {
-  padding-top: 0.85rem;
-  border-top: 1px solid var(--border-subtle);
-}
-
 .map-nav-label {
   font-size: 0.85rem;
   font-weight: 700;
